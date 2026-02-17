@@ -1,0 +1,294 @@
+2026-02-17 17:54:43 | INFO     | Configuration loaded from lab_config.json
+2026-02-17 17:54:43 | INFO     | Loaded labs: ['Lab1', 'Lab2', 'Lab3', 'Lab4', 'Lab5']
+2026-02-17 17:54:43 | INFO     |   Lab1: 5 computers - IPs: ['192.168.1.101', '192.168.1.102', '192.168.1.103', '192.168.1.104', '192.168.1.105']
+2026-02-17 17:54:43 | INFO     |   Lab2: 5 computers - IPs: ['192.168.1.201', '192.168.1.202', '192.168.1.203', '192.168.1.204', '192.168.1.205']
+2026-02-17 17:54:43 | INFO     |   Lab3: 3 computers - IPs: ['192.168.1.301', '192.168.1.302', '192.168.1.303']
+2026-02-17 17:54:43 | INFO     |   Lab4: 3 computers - IPs: ['192.168.1.401', '192.168.1.402', '192.168.1.403']
+2026-02-17 17:54:43 | INFO     |   Lab5: 3 computers - IPs: ['192.168.1.501', '192.168.1.502', '192.168.1.503']
+2026-02-17 17:54:43 | INFO     | ======================================================================
+2026-02-17 17:54:43 | INFO     | DRY RUN MODE
+2026-02-17 17:54:43 | INFO     | ======================================================================
+2026-02-17 17:54:43 | INFO     | ======================================================================
+2026-02-17 17:54:43 | INFO     | Lab Shutdown System v1.0.0
+2026-02-17 17:54:43 | INFO     | Started at: 2026-02-17 17:54:43
+2026-02-17 17:54:43 | INFO     | ======================================================================
+2026-02-17 17:54:43 | INFO     | Total computers: 19
+2026-02-17 17:54:43 | INFO     | Warning sequence: [300, 180, 60, 30]
+2026-02-17 17:54:43 | INFO     | Sending 300s warnings to 19 computers...
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.101: This computer will shutdown in 300 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.102: This computer will shutdown in 300 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.103: This computer will shutdown in 300 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.104: This computer will shutdown in 300 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.105: This computer will shutdown in 300 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.201: This computer will shutdown in 300 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.202: This computer will shutdown in 300 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.203: This computer will shutdown in 300 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.204: This computer will shutdown in 300 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.205: This computer will shutdown in 300 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.301: This computer will shutdown in 300 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.302: This computer will shutdown in 300 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.303: This computer will shutdown in 300 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.401: This computer will shutdown in 300 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.402: This computer will shutdown in 300 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.403: This computer will shutdown in 300 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.501: This computer will shutdown in 300 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.502: This computer will shutdown in 300 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.503: This computer will shutdown in 300 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | Waiting 120s until next warning...
+2026-02-17 17:54:43 | INFO     | Sending 180s warnings to 19 computers...
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.101: This computer will shutdown in 180 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.102: This computer will shutdown in 180 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.103: This computer will shutdown in 180 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.104: This computer will shutdown in 180 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.105: This computer will shutdown in 180 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.201: This computer will shutdown in 180 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.202: This computer will shutdown in 180 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.203: This computer will shutdown in 180 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.205: This computer will shutdown in 180 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.204: This computer will shutdown in 180 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.302: This computer will shutdown in 180 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.301: This computer will shutdown in 180 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.303: This computer will shutdown in 180 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.401: This computer will shutdown in 180 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.402: This computer will shutdown in 180 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.403: This computer will shutdown in 180 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.501: This computer will shutdown in 180 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.502: This computer will shutdown in 180 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.503: This computer will shutdown in 180 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | Waiting 120s until next warning...
+2026-02-17 17:54:43 | INFO     | Sending 60s warnings to 19 computers...
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.101: This computer will shutdown in 60 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.102: This computer will shutdown in 60 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.103: This computer will shutdown in 60 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.104: This computer will shutdown in 60 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.105: This computer will shutdown in 60 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.202: This computer will shutdown in 60 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.201: This computer will shutdown in 60 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.203: This computer will shutdown in 60 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.204: This computer will shutdown in 60 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.205: This computer will shutdown in 60 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.301: This computer will shutdown in 60 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.302: This computer will shutdown in 60 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.303: This computer will shutdown in 60 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.401: This computer will shutdown in 60 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.402: This computer will shutdown in 60 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.403: This computer will shutdown in 60 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.501: This computer will shutdown in 60 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.502: This computer will shutdown in 60 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.503: This computer will shutdown in 60 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | Waiting 30s until next warning...
+2026-02-17 17:54:43 | INFO     | Sending 30s warnings to 19 computers...
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.101: This computer will shutdown in 30 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.102: This computer will shutdown in 30 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.103: This computer will shutdown in 30 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.104: This computer will shutdown in 30 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.105: This computer will shutdown in 30 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.201: This computer will shutdown in 30 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.202: This computer will shutdown in 30 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.203: This computer will shutdown in 30 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.204: This computer will shutdown in 30 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.205: This computer will shutdown in 30 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.301: This computer will shutdown in 30 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.302: This computer will shutdown in 30 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.303: This computer will shutdown in 30 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.401: This computer will shutdown in 30 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.402: This computer will shutdown in 30 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.403: This computer will shutdown in 30 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.501: This computer will shutdown in 30 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.502: This computer will shutdown in 30 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Message to 192.168.1.503: This computer will shutdown in 30 seconds. Please save your work!
+2026-02-17 17:54:43 | INFO     | Final warning sent. Waiting 30s before shutdown...
+2026-02-17 17:54:43 | INFO     | 
+======================================================================
+2026-02-17 17:54:43 | INFO     | Initiating shutdown sequence
+2026-02-17 17:54:43 | INFO     | ======================================================================
+2026-02-17 17:54:43 | INFO     | Processing Lab1: 5 computers
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Shutdown 192.168.1.101 via Veyon
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Shutdown 192.168.1.102 via Veyon
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Shutdown 192.168.1.103 via Veyon
+2026-02-17 17:54:43 | INFO     | ✓ 192.168.1.103 shutdown initiated
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Shutdown 192.168.1.105 via Veyon
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Shutdown 192.168.1.104 via Veyon
+2026-02-17 17:54:43 | INFO     | ✓ 192.168.1.101 shutdown initiated
+2026-02-17 17:54:43 | INFO     | ✓ 192.168.1.102 shutdown initiated
+2026-02-17 17:54:43 | INFO     | ✓ 192.168.1.105 shutdown initiated
+2026-02-17 17:54:43 | INFO     | ✓ 192.168.1.104 shutdown initiated
+2026-02-17 17:54:43 | INFO     | Processing Lab2: 5 computers
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Shutdown 192.168.1.201 via Veyon
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Shutdown 192.168.1.202 via Veyon
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Shutdown 192.168.1.203 via Veyon
+2026-02-17 17:54:43 | INFO     | ✓ 192.168.1.201 shutdown initiated
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Shutdown 192.168.1.205 via Veyon
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Shutdown 192.168.1.204 via Veyon
+2026-02-17 17:54:43 | INFO     | ✓ 192.168.1.202 shutdown initiated
+2026-02-17 17:54:43 | INFO     | ✓ 192.168.1.203 shutdown initiated
+2026-02-17 17:54:43 | INFO     | ✓ 192.168.1.205 shutdown initiated
+2026-02-17 17:54:43 | INFO     | ✓ 192.168.1.204 shutdown initiated
+2026-02-17 17:54:43 | INFO     | Processing Lab3: 3 computers
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Shutdown 192.168.1.301 via Veyon
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Shutdown 192.168.1.302 via Veyon
+2026-02-17 17:54:43 | INFO     | ✓ 192.168.1.301 shutdown initiated
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Shutdown 192.168.1.303 via Veyon
+2026-02-17 17:54:43 | INFO     | ✓ 192.168.1.302 shutdown initiated
+2026-02-17 17:54:43 | INFO     | ✓ 192.168.1.303 shutdown initiated
+2026-02-17 17:54:43 | INFO     | Processing Lab4: 3 computers
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Shutdown 192.168.1.401 via Veyon
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Shutdown 192.168.1.402 via Veyon
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Shutdown 192.168.1.403 via Veyon
+2026-02-17 17:54:43 | INFO     | ✓ 192.168.1.401 shutdown initiated
+2026-02-17 17:54:43 | INFO     | ✓ 192.168.1.402 shutdown initiated
+2026-02-17 17:54:43 | INFO     | ✓ 192.168.1.403 shutdown initiated
+2026-02-17 17:54:43 | INFO     | Processing Lab5: 3 computers
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Shutdown 192.168.1.501 via Veyon
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Shutdown 192.168.1.502 via Veyon
+2026-02-17 17:54:43 | INFO     | ✓ 192.168.1.501 shutdown initiated
+2026-02-17 17:54:43 | INFO     | [DRY RUN] Shutdown 192.168.1.503 via Veyon
+2026-02-17 17:54:43 | INFO     | ✓ 192.168.1.502 shutdown initiated
+2026-02-17 17:54:43 | INFO     | ✓ 192.168.1.503 shutdown initiated
+2026-02-17 17:54:43 | INFO     | 
+======================================================================
+2026-02-17 17:54:43 | INFO     | SHUTDOWN SUMMARY
+2026-02-17 17:54:43 | INFO     | ======================================================================
+2026-02-17 17:54:43 | INFO     | Total computers:    19
+2026-02-17 17:54:43 | INFO     | Successful:         19
+2026-02-17 17:54:43 | INFO     | Failed:             0
+2026-02-17 17:54:43 | INFO     | Success rate:       100.0%
+2026-02-17 17:54:43 | INFO     | Duration:           0.1s
+2026-02-17 17:54:43 | INFO     | Completed at:       2026-02-17 17:54:43
+2026-02-17 17:54:43 | INFO     | ======================================================================
+2026-02-17 17:55:29 | INFO     | Configuration loaded from lab_config.json
+2026-02-17 17:55:29 | INFO     | Loaded labs: ['Lab1', 'Lab2', 'Lab3', 'Lab4', 'Lab5']
+2026-02-17 17:55:29 | INFO     |   Lab1: 5 computers - IPs: ['192.168.1.101', '192.168.1.102', '192.168.1.103', '192.168.1.104', '192.168.1.105']
+2026-02-17 17:55:29 | INFO     |   Lab2: 5 computers - IPs: ['192.168.1.201', '192.168.1.202', '192.168.1.203', '192.168.1.204', '192.168.1.205']
+2026-02-17 17:55:29 | INFO     |   Lab3: 3 computers - IPs: ['192.168.1.301', '192.168.1.302', '192.168.1.303']
+2026-02-17 17:55:29 | INFO     |   Lab4: 3 computers - IPs: ['192.168.1.401', '192.168.1.402', '192.168.1.403']
+2026-02-17 17:55:29 | INFO     |   Lab5: 3 computers - IPs: ['192.168.1.501', '192.168.1.502', '192.168.1.503']
+2026-02-17 17:55:29 | INFO     | ======================================================================
+2026-02-17 17:55:29 | INFO     | Lab Shutdown System v1.0.0
+2026-02-17 17:55:29 | INFO     | Started at: 2026-02-17 17:55:29
+2026-02-17 17:55:29 | INFO     | ======================================================================
+2026-02-17 17:55:29 | INFO     | Total computers: 19
+2026-02-17 17:55:29 | INFO     | Warning sequence: [300, 180, 60, 30]
+2026-02-17 17:55:29 | INFO     | Sending 300s warnings to 19 computers...
+2026-02-17 17:55:29 | WARNING  | Message failed for 192.168.1.105: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:55:29 | WARNING  | Message failed for 192.168.1.205: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:55:29 | WARNING  | Message failed for 192.168.1.204: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:55:29 | WARNING  | Message failed for 192.168.1.103: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:55:29 | WARNING  | Message failed for 192.168.1.101: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:55:29 | WARNING  | Message failed for 192.168.1.203: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:55:29 | WARNING  | Message failed for 192.168.1.102: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:55:29 | WARNING  | Message failed for 192.168.1.202: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:55:29 | WARNING  | Message failed for 192.168.1.104: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:55:29 | WARNING  | Message failed for 192.168.1.201: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:55:30 | WARNING  | Message failed for 192.168.1.301: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:55:30 | WARNING  | Message failed for 192.168.1.303: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:55:30 | WARNING  | Message failed for 192.168.1.502: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:55:30 | WARNING  | Message failed for 192.168.1.302: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:55:30 | WARNING  | Message failed for 192.168.1.403: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:55:30 | WARNING  | Message failed for 192.168.1.503: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:55:30 | WARNING  | Message failed for 192.168.1.401: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:55:30 | WARNING  | Message failed for 192.168.1.402: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:55:30 | WARNING  | Message failed for 192.168.1.501: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:55:30 | INFO     | Waiting 120s until next warning...
+2026-02-17 17:57:30 | INFO     | Sending 180s warnings to 19 computers...
+2026-02-17 17:57:30 | WARNING  | Message failed for 192.168.1.203: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:57:30 | WARNING  | Message failed for 192.168.1.103: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:57:30 | WARNING  | Message failed for 192.168.1.102: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:57:30 | WARNING  | Message failed for 192.168.1.101: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:57:30 | WARNING  | Message failed for 192.168.1.105: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:57:30 | WARNING  | Message failed for 192.168.1.104: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:57:30 | WARNING  | Message failed for 192.168.1.205: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:57:30 | WARNING  | Message failed for 192.168.1.201: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:57:30 | WARNING  | Message failed for 192.168.1.301: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:57:30 | WARNING  | Message failed for 192.168.1.204: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:57:30 | WARNING  | Message failed for 192.168.1.202: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:57:30 | WARNING  | Message failed for 192.168.1.302: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:57:30 | WARNING  | Message failed for 192.168.1.303: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:57:30 | WARNING  | Message failed for 192.168.1.401: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:57:30 | WARNING  | Message failed for 192.168.1.501: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:57:30 | WARNING  | Message failed for 192.168.1.403: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:57:30 | WARNING  | Message failed for 192.168.1.402: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:57:30 | WARNING  | Message failed for 192.168.1.502: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:57:30 | WARNING  | Message failed for 192.168.1.503: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:57:30 | INFO     | Waiting 120s until next warning...
+2026-02-17 17:59:30 | INFO     | Sending 60s warnings to 19 computers...
+2026-02-17 17:59:30 | WARNING  | Message failed for 192.168.1.103: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:59:30 | WARNING  | Message failed for 192.168.1.104: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:59:30 | WARNING  | Message failed for 192.168.1.203: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:59:31 | WARNING  | Message failed for 192.168.1.204: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:59:31 | WARNING  | Message failed for 192.168.1.105: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:59:31 | WARNING  | Message failed for 192.168.1.101: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:59:31 | WARNING  | Message failed for 192.168.1.202: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:59:31 | WARNING  | Message failed for 192.168.1.201: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:59:31 | WARNING  | Message failed for 192.168.1.102: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:59:31 | WARNING  | Message failed for 192.168.1.205: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:59:31 | WARNING  | Message failed for 192.168.1.301: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:59:31 | WARNING  | Message failed for 192.168.1.401: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:59:31 | WARNING  | Message failed for 192.168.1.302: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:59:31 | WARNING  | Message failed for 192.168.1.501: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:59:31 | WARNING  | Message failed for 192.168.1.303: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:59:31 | WARNING  | Message failed for 192.168.1.403: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:59:31 | WARNING  | Message failed for 192.168.1.402: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:59:31 | WARNING  | Message failed for 192.168.1.503: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:59:31 | WARNING  | Message failed for 192.168.1.502: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 17:59:31 | INFO     | Waiting 30s until next warning...
+2026-02-17 18:00:01 | INFO     | Sending 30s warnings to 19 computers...
+2026-02-17 18:00:06 | WARNING  | Message failed for 192.168.1.103: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 18:00:06 | WARNING  | Message failed for 192.168.1.203: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 18:00:06 | WARNING  | Message failed for 192.168.1.104: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 18:00:06 | WARNING  | Message failed for 192.168.1.205: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 18:00:06 | WARNING  | Message failed for 192.168.1.201: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 18:00:06 | WARNING  | Message failed for 192.168.1.202: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 18:00:06 | WARNING  | Message failed for 192.168.1.105: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 18:00:06 | WARNING  | Message failed for 192.168.1.102: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 18:00:06 | WARNING  | Message failed for 192.168.1.204: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 18:00:06 | WARNING  | Message failed for 192.168.1.101: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 18:00:06 | WARNING  | Message failed for 192.168.1.301: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 18:00:06 | WARNING  | Message failed for 192.168.1.302: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 18:00:06 | WARNING  | Message failed for 192.168.1.303: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 18:00:06 | WARNING  | Message failed for 192.168.1.402: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 18:00:06 | WARNING  | Message failed for 192.168.1.401: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 18:00:06 | WARNING  | Message failed for 192.168.1.403: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 18:00:06 | WARNING  | Message failed for 192.168.1.501: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 18:00:06 | WARNING  | Message failed for 192.168.1.502: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 18:00:06 | WARNING  | Message failed for 192.168.1.503: [ERROR] No module specified or module not found - available modules are:
+2026-02-17 18:00:06 | INFO     | Final warning sent. Waiting 30s before shutdown...
+2026-02-17 18:00:36 | INFO     | 
+======================================================================
+2026-02-17 18:00:36 | INFO     | Initiating shutdown sequence
+2026-02-17 18:00:36 | INFO     | ======================================================================
+2026-02-17 18:00:36 | INFO     | Processing Lab1: 5 computers
+2026-02-17 18:00:36 | ERROR    | ✗ 192.168.1.103 failed: [ERROR] Invalid command!
+2026-02-17 18:00:36 | ERROR    | ✗ 192.168.1.105 failed: [ERROR] Invalid command!
+2026-02-17 18:00:36 | ERROR    | ✗ 192.168.1.102 failed: [ERROR] Invalid command!
+2026-02-17 18:00:36 | ERROR    | ✗ 192.168.1.104 failed: [ERROR] Invalid command!
+2026-02-17 18:00:36 | ERROR    | ✗ 192.168.1.101 failed: [ERROR] Invalid command!
+2026-02-17 18:00:36 | INFO     | Processing Lab2: 5 computers
+2026-02-17 18:00:36 | ERROR    | ✗ 192.168.1.202 failed: [ERROR] Invalid command!
+2026-02-17 18:00:37 | ERROR    | ✗ 192.168.1.205 failed: [ERROR] Invalid command!
+2026-02-17 18:00:37 | ERROR    | ✗ 192.168.1.203 failed: [ERROR] Invalid command!
+2026-02-17 18:00:37 | ERROR    | ✗ 192.168.1.204 failed: [ERROR] Invalid command!
+2026-02-17 18:00:37 | ERROR    | ✗ 192.168.1.201 failed: [ERROR] Invalid command!
+2026-02-17 18:00:37 | INFO     | Processing Lab3: 3 computers
+2026-02-17 18:00:37 | ERROR    | ✗ 192.168.1.303 failed: [ERROR] Invalid command!
+2026-02-17 18:00:37 | ERROR    | ✗ 192.168.1.301 failed: [ERROR] Invalid command!
+2026-02-17 18:00:37 | ERROR    | ✗ 192.168.1.302 failed: [ERROR] Invalid command!
+2026-02-17 18:00:37 | INFO     | Processing Lab4: 3 computers
+2026-02-17 18:00:37 | ERROR    | ✗ 192.168.1.401 failed: [ERROR] Invalid command!
+2026-02-17 18:00:37 | ERROR    | ✗ 192.168.1.403 failed: [ERROR] Invalid command!
+2026-02-17 18:00:37 | ERROR    | ✗ 192.168.1.402 failed: [ERROR] Invalid command!
+2026-02-17 18:00:37 | INFO     | Processing Lab5: 3 computers
+2026-02-17 18:00:37 | ERROR    | ✗ 192.168.1.502 failed: [ERROR] Invalid command!
+2026-02-17 18:00:37 | ERROR    | ✗ 192.168.1.503 failed: [ERROR] Invalid command!
+2026-02-17 18:00:37 | ERROR    | ✗ 192.168.1.501 failed: [ERROR] Invalid command!
+2026-02-17 18:00:37 | INFO     | 
+======================================================================
+2026-02-17 18:00:37 | INFO     | SHUTDOWN SUMMARY
+2026-02-17 18:00:37 | INFO     | ======================================================================
+2026-02-17 18:00:37 | INFO     | Total computers:    19
+2026-02-17 18:00:37 | INFO     | Successful:         0
+2026-02-17 18:00:37 | INFO     | Failed:             19
+2026-02-17 18:00:37 | INFO     | Success rate:       0.0%
+2026-02-17 18:00:37 | INFO     | Duration:           307.8s
+2026-02-17 18:00:37 | INFO     | Completed at:       2026-02-17 18:00:37
+2026-02-17 18:00:37 | INFO     | ======================================================================

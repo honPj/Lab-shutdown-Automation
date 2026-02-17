@@ -1,0 +1,45 @@
+{
+    "veyon_cli_path": "C:\\Program Files\\Veyon\\veyon-cli.exe",
+    "shutdown_method": "veyon",
+    "warning_message": "This computer will shutdown in {time} seconds. Please save your work!",
+    "warning_intervals": [
+        300,
+        180,
+        60,
+        30
+    ],
+    "final_shutdown_delay": 30,
+    "max_concurrent_operations": 10,
+    "operation_timeout": 30,
+    "labs": {
+        "Lab1": [
+            "192.168.1.101",
+            "192.168.1.102",
+            "192.168.1.103",
+            "192.168.1.104",
+            "192.168.1.105"
+        ],
+        "Lab2": [
+            "192.168.1.201",
+            "192.168.1.202",
+            "192.168.1.203",
+            "192.168.1.204",
+            "192.168.1.205"
+        ],
+        "Lab3": [
+            "192.168.1.301",
+            "192.168.1.302",
+            "192.168.1.303"
+        ],
+        "Lab4": [
+            "192.168.1.401",
+            "192.168.1.402",
+            "192.168.1.403"
+        ],
+        "Lab5": [
+            "192.168.1.501",
+            "192.168.1.502",
+            "192.168.1.503"
+        ]
+    }
+}
